@@ -17,6 +17,7 @@ final class HomeViewModelTests: XCTestCase {
         viewModel = HomeViewModel()
         RESTServiceMockInstance = RESTServiceMock()
         analyticsMock = AnaltyicsServiceMock()
+        InjectedValues[\.keyChainService].keyValues[Constants.weatherAPIKey] = "test"
         InjectedValues[\.analytics] = analyticsMock
     }
 

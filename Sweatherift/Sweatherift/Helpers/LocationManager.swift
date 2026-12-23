@@ -16,7 +16,8 @@ class LocationManager: NSObject, ObservableObject, CLLocationManagerDelegate {
    @Published var location: CLLocationCoordinate2D?
    @Published var hasError = false
    @Published var hasSharedLocation = false
-   
+   private var isWaitingForPermission = false
+
    // MARK: - Init
 
    override init() {
@@ -27,6 +28,19 @@ class LocationManager: NSObject, ObservableObject, CLLocationManagerDelegate {
    // MARK: - Methods
 
    func requestLocation() {
+      if manager.authorizationStatus == .notDetermined {
+         isWaitingForPermission = true
+         manager.requestWhenInUseAuthorization()
+      } else {
+         manager.requestLocation()
+      }
+   }
+
+   func locationManagerDidChangeAuthorization(_ manager: CLLocationManager) {
+      guard isWaitingForPermission, manager.authorizationStatus != .notDetermined else {
+         return
+      }
+      isWaitingForPermission = false
       manager.requestLocation()
    }
 

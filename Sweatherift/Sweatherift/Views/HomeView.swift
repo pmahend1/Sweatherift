@@ -6,7 +6,6 @@
 //
 
 import Combine
-import CoreLocationUI
 import SwiftUI
 
 struct HomeView: View {
@@ -61,11 +60,13 @@ struct HomeView: View {
 
             if viewModel.searchText.isEmpty {
                if !locationManager.hasSharedLocation {
-                  LocationButton(.shareMyCurrentLocation) {
+                  Button(Localized.shareMyCurrentLocation) {
                      locationManager.requestLocation()
                   }
-                  .frame(height: 70)
-                  .foregroundColor(.label)
+                  .font(.body.bold())
+                  .frame(width: 350, height: 70)
+                  .background(Color.accent)
+                  .foregroundColor(Color.buttonLabelColor)
                   .clipShape(RoundedRectangle(cornerRadius: 10))
                   .padding(.init(top: 10, leading: 5, bottom: 10, trailing: 5))
                } else {

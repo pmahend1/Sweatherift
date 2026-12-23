@@ -19,6 +19,7 @@ final class WeatherViewModelTests: XCTestCase {
       viewModel = WeatherViewModel(for: Location(name: "Charlotte", lat: 40.0, lon: 40.0, country: "US", state: "NC"))
       RESTServiceMockInstance = RESTServiceMock()
       analyticsMock = AnaltyicsServiceMock()
+      InjectedValues[\.keyChainService].keyValues[Constants.weatherAPIKey] = "test"
       InjectedValues[\.analytics] = analyticsMock
    }
 
@@ -44,6 +45,7 @@ final class WeatherViewModelTests: XCTestCase {
       XCTAssertNotNil(viewModel.coOrdinates)
    }
    
+   @MainActor
    func test_getWeather_succeeds() async {
       let weatherMock = WeatherMockFactory.makeWeatherReportByLatLon()
       RESTServiceMockInstance.returnableObject = weatherMock
@@ -52,6 +54,7 @@ final class WeatherViewModelTests: XCTestCase {
       XCTAssertNotNil(viewModel.weatherReport)
    }
    
+   @MainActor
    func test_getWeather_handlesError() async {
       RESTServiceMockInstance.shouldError = true
       InjectedValues[\.RESTService] = RESTServiceMockInstance

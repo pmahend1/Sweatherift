@@ -32,6 +32,7 @@
 "save" = "Save";
 "saveAPIKey" = "Save API Key";
 "searchDescription" = "Enter at least 3 characters to begin search or share your location.";
+"shareMyCurrentLocation" = "Share My Current Location";
 "show" = "Show";
 "speed:%@" = "Speed: %@km/h";//TODO: - convert to locale mph or kmh
 "temperature:%@" = "Temperature: %@";

@@ -67,6 +67,28 @@
 		6EE869592A0163370005A106 /* CachedAsyncImageLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EE869582A0163370005A106 /* CachedAsyncImageLoader.swift */; };
 		6EFEFF842A0B274100878230 /* KeyChainProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EFEFF832A0B274100878230 /* KeyChainProtocol.swift */; };
 		6EFEFF862A0B283000878230 /* KeyChainService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EFEFF852A0B283000878230 /* KeyChainService.swift */; };
+		6E60E6839A70A221BB3B491D /* City.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E6C04E9CB9A0AE4AEBDA6A6 /* City.swift */; };
+		6E4D62EEC4E1C3F1DFFC899E /* CityComparison.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E6B51804A1B33719E4CC06B /* CityComparison.swift */; };
+		6EB798D8FBF41219853C429F /* CurrentConditions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E33688D32F9C14958D3C59E /* CurrentConditions.swift */; };
+		6E5515598729698D535654B7 /* DayForecast.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EEE25A86008C51AD8D905CF /* DayForecast.swift */; };
+		6ECFC9542CC93FE67397BCD1 /* HourForecast.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EC07C732CDCCE84F94CA9C7 /* HourForecast.swift */; };
+		6E77181EF03C72AE5BD6E74E /* LeastSweatyHoursFinder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E5599507ED8991AFA4907AF /* LeastSweatyHoursFinder.swift */; };
+		6E670EEF8F70B0A662DB3FA1 /* MugginessRelation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EA8A7AD2BF96537971F4351 /* MugginessRelation.swift */; };
+		6EF7B26D361723FEA7681DF2 /* RainMinute.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EE5E25EC848B52CE6ED9727 /* RainMinute.swift */; };
+		6E7EF9AD8087F6D1D0812D05 /* SweatLevel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E6692E1B90E9D2D01B83EFE /* SweatLevel.swift */; };
+		6E6D470D0629DB26E81A588B /* SweatScore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ED7DACB248A526CDC07C3A5 /* SweatScore.swift */; };
+		6E27E1E09D6251AAC06C528B /* SweatpocalypseFinder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E5FC150F33113128DA2B126 /* SweatpocalypseFinder.swift */; };
+		6E610B90A7FEAF92F4C978DC /* SweatpocalypseForecast.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E2B764210C95D9861E952A1 /* SweatpocalypseForecast.swift */; };
+		6E72F96566D8CDA72097B7C2 /* TemperatureRelation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ED2EFD3C4C128A877FFF570 /* TemperatureRelation.swift */; };
+		6E2E6192A0503AE181C0F162 /* WeatherAlertInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EE1AFE9EB5C320902BFF63B /* WeatherAlertInfo.swift */; };
+		6E3B81FE25E339E0CC69F0E9 /* WeatherSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E0470DA63B20C2C13F915B4 /* WeatherSnapshot.swift */; };
+		6E008CE736902F2CC4800BC7 /* WindReading.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E20258F2FBCD09536F45861 /* WindReading.swift */; };
+		6E7DD40B540FB0DCCE5E7291 /* CityComparisonTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E60F04B3344D784997876FA /* CityComparisonTests.swift */; };
+		6E6972D4F78407DF80D99423 /* ForecastFixture.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E714AB8E4483854DB427DAA /* ForecastFixture.swift */; };
+		6E56897259665D9F17BFFB7B /* LeastSweatyHoursFinderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EE420E2D37CD0B1E9A8BA20 /* LeastSweatyHoursFinderTests.swift */; };
+		6EAA3840110A1F4BC7C6EE9E /* SweatScoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E5DCD70522FEA74871972C5 /* SweatScoreTests.swift */; };
+		6EEAB127205C42A454AA270C /* SweatpocalypseFinderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E1C350239E1182CB976252A /* SweatpocalypseFinderTests.swift */; };
+		6ECB8EAAB86A75F41D0DCA5B /* WeatherSnapshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E8BB14299EB3204657986E2 /* WeatherSnapshotTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -149,6 +171,28 @@
 		6EE869582A0163370005A106 /* CachedAsyncImageLoader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CachedAsyncImageLoader.swift; sourceTree = "<group>"; };
 		6EFEFF832A0B274100878230 /* KeyChainProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyChainProtocol.swift; sourceTree = "<group>"; };
 		6EFEFF852A0B283000878230 /* KeyChainService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KeyChainService.swift; sourceTree = "<group>"; };
+		6E6C04E9CB9A0AE4AEBDA6A6 /* City.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = City.swift; sourceTree = "<group>"; };
+		6E6B51804A1B33719E4CC06B /* CityComparison.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CityComparison.swift; sourceTree = "<group>"; };
+		6E33688D32F9C14958D3C59E /* CurrentConditions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CurrentConditions.swift; sourceTree = "<group>"; };
+		6EEE25A86008C51AD8D905CF /* DayForecast.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DayForecast.swift; sourceTree = "<group>"; };
+		6EC07C732CDCCE84F94CA9C7 /* HourForecast.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HourForecast.swift; sourceTree = "<group>"; };
+		6E5599507ED8991AFA4907AF /* LeastSweatyHoursFinder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeastSweatyHoursFinder.swift; sourceTree = "<group>"; };
+		6EA8A7AD2BF96537971F4351 /* MugginessRelation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MugginessRelation.swift; sourceTree = "<group>"; };
+		6EE5E25EC848B52CE6ED9727 /* RainMinute.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RainMinute.swift; sourceTree = "<group>"; };
+		6E6692E1B90E9D2D01B83EFE /* SweatLevel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SweatLevel.swift; sourceTree = "<group>"; };
+		6ED7DACB248A526CDC07C3A5 /* SweatScore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SweatScore.swift; sourceTree = "<group>"; };
+		6E5FC150F33113128DA2B126 /* SweatpocalypseFinder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SweatpocalypseFinder.swift; sourceTree = "<group>"; };
+		6E2B764210C95D9861E952A1 /* SweatpocalypseForecast.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SweatpocalypseForecast.swift; sourceTree = "<group>"; };
+		6ED2EFD3C4C128A877FFF570 /* TemperatureRelation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TemperatureRelation.swift; sourceTree = "<group>"; };
+		6EE1AFE9EB5C320902BFF63B /* WeatherAlertInfo.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherAlertInfo.swift; sourceTree = "<group>"; };
+		6E0470DA63B20C2C13F915B4 /* WeatherSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherSnapshot.swift; sourceTree = "<group>"; };
+		6E20258F2FBCD09536F45861 /* WindReading.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WindReading.swift; sourceTree = "<group>"; };
+		6E60F04B3344D784997876FA /* CityComparisonTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CityComparisonTests.swift; sourceTree = "<group>"; };
+		6E714AB8E4483854DB427DAA /* ForecastFixture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ForecastFixture.swift; sourceTree = "<group>"; };
+		6EE420E2D37CD0B1E9A8BA20 /* LeastSweatyHoursFinderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LeastSweatyHoursFinderTests.swift; sourceTree = "<group>"; };
+		6E5DCD70522FEA74871972C5 /* SweatScoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SweatScoreTests.swift; sourceTree = "<group>"; };
+		6E1C350239E1182CB976252A /* SweatpocalypseFinderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SweatpocalypseFinderTests.swift; sourceTree = "<group>"; };
+		6E8BB14299EB3204657986E2 /* WeatherSnapshotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherSnapshotTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -331,6 +375,7 @@
 		6EBB4BC829FB0717005C35CF /* Sweatherift */ = {
 			isa = PBXGroup;
 			children = (
+				6EC9E6E638ECEB99C135F565 /* Domain */,
 				6EBCB73C29FF8039000F8F19 /* Info.plist */,
 				6E96E66229FF69AD002B3492 /* Resources */,
 				6EA75C3E29FB585600602ED0 /* Core */,
@@ -355,6 +400,7 @@
 		6EBB4BD929FB0719005C35CF /* SweatheriftTests */ = {
 			isa = PBXGroup;
 			children = (
+				6E8377CF88B80167D4CF4166 /* Domain */,
 				6E9C69D729FED805006CEDAD /* MockLibrary */,
 				6E9C69CD29FED0B2006CEDAD /* Mocks */,
 				6E9C69D529FED79F006CEDAD /* HomeViewModelTests.swift */,
@@ -370,6 +416,42 @@
 				6EBB4BE629FB0719005C35CF /* SweatheriftUITestsLaunchTests.swift */,
 			);
 			path = SweatheriftUITests;
+			sourceTree = "<group>";
+		};
+		6EC9E6E638ECEB99C135F565 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				6E6C04E9CB9A0AE4AEBDA6A6 /* City.swift */,
+				6E6B51804A1B33719E4CC06B /* CityComparison.swift */,
+				6E33688D32F9C14958D3C59E /* CurrentConditions.swift */,
+				6EEE25A86008C51AD8D905CF /* DayForecast.swift */,
+				6EC07C732CDCCE84F94CA9C7 /* HourForecast.swift */,
+				6E5599507ED8991AFA4907AF /* LeastSweatyHoursFinder.swift */,
+				6EA8A7AD2BF96537971F4351 /* MugginessRelation.swift */,
+				6EE5E25EC848B52CE6ED9727 /* RainMinute.swift */,
+				6E6692E1B90E9D2D01B83EFE /* SweatLevel.swift */,
+				6ED7DACB248A526CDC07C3A5 /* SweatScore.swift */,
+				6E5FC150F33113128DA2B126 /* SweatpocalypseFinder.swift */,
+				6E2B764210C95D9861E952A1 /* SweatpocalypseForecast.swift */,
+				6ED2EFD3C4C128A877FFF570 /* TemperatureRelation.swift */,
+				6EE1AFE9EB5C320902BFF63B /* WeatherAlertInfo.swift */,
+				6E0470DA63B20C2C13F915B4 /* WeatherSnapshot.swift */,
+				6E20258F2FBCD09536F45861 /* WindReading.swift */,
+			);
+			path = Domain;
+			sourceTree = "<group>";
+		};
+		6E8377CF88B80167D4CF4166 /* Domain */ = {
+			isa = PBXGroup;
+			children = (
+				6E60F04B3344D784997876FA /* CityComparisonTests.swift */,
+				6E714AB8E4483854DB427DAA /* ForecastFixture.swift */,
+				6EE420E2D37CD0B1E9A8BA20 /* LeastSweatyHoursFinderTests.swift */,
+				6E5DCD70522FEA74871972C5 /* SweatScoreTests.swift */,
+				6E1C350239E1182CB976252A /* SweatpocalypseFinderTests.swift */,
+				6E8BB14299EB3204657986E2 /* WeatherSnapshotTests.swift */,
+			);
+			path = Domain;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -509,6 +591,22 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				6E60E6839A70A221BB3B491D /* City.swift in Sources */,
+				6E4D62EEC4E1C3F1DFFC899E /* CityComparison.swift in Sources */,
+				6EB798D8FBF41219853C429F /* CurrentConditions.swift in Sources */,
+				6E5515598729698D535654B7 /* DayForecast.swift in Sources */,
+				6ECFC9542CC93FE67397BCD1 /* HourForecast.swift in Sources */,
+				6E77181EF03C72AE5BD6E74E /* LeastSweatyHoursFinder.swift in Sources */,
+				6E670EEF8F70B0A662DB3FA1 /* MugginessRelation.swift in Sources */,
+				6EF7B26D361723FEA7681DF2 /* RainMinute.swift in Sources */,
+				6E7EF9AD8087F6D1D0812D05 /* SweatLevel.swift in Sources */,
+				6E6D470D0629DB26E81A588B /* SweatScore.swift in Sources */,
+				6E27E1E09D6251AAC06C528B /* SweatpocalypseFinder.swift in Sources */,
+				6E610B90A7FEAF92F4C978DC /* SweatpocalypseForecast.swift in Sources */,
+				6E72F96566D8CDA72097B7C2 /* TemperatureRelation.swift in Sources */,
+				6E2E6192A0503AE181C0F162 /* WeatherAlertInfo.swift in Sources */,
+				6E3B81FE25E339E0CC69F0E9 /* WeatherSnapshot.swift in Sources */,
+				6E008CE736902F2CC4800BC7 /* WindReading.swift in Sources */,
 				6EA75C4A29FC319700602ED0 /* Weather.swift in Sources */,
 				6EDBB2A729FE28D90044F34D /* InjectedKeys.swift in Sources */,
 				6E96E66429FF6A72002B3492 /* Localized.swift in Sources */,
@@ -559,6 +657,12 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				6E7DD40B540FB0DCCE5E7291 /* CityComparisonTests.swift in Sources */,
+				6E6972D4F78407DF80D99423 /* ForecastFixture.swift in Sources */,
+				6E56897259665D9F17BFFB7B /* LeastSweatyHoursFinderTests.swift in Sources */,
+				6EAA3840110A1F4BC7C6EE9E /* SweatScoreTests.swift in Sources */,
+				6EEAB127205C42A454AA270C /* SweatpocalypseFinderTests.swift in Sources */,
+				6ECB8EAAB86A75F41D0DCA5B /* WeatherSnapshotTests.swift in Sources */,
 				6E96E64629FEE00F002B3492 /* AnaltyicsServiceMock.swift in Sources */,
 				6E96E64829FEE27B002B3492 /* WeatherMockFactory.swift in Sources */,
 				6E9C69CF29FED0CF006CEDAD /* RESTServiceMock.swift in Sources */,

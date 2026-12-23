@@ -25,6 +25,7 @@ enum Localized {
    static let save = String(localized: "save", comment: "Save")
    static let saveAPIKey = String(localized: "saveAPIKey", comment: "Save API Key")
    static let searchDescription = String(localized: "searchDescription", comment: "Enter at least 3 characters to begin search or share your location.")
+   static let shareMyCurrentLocation = String(localized: "shareMyCurrentLocation", comment: "Share My Current Location")
    static let show = String(localized: "show", comment: "Show")
    static let wind = String(localized: "wind", comment: "Wind")
    
