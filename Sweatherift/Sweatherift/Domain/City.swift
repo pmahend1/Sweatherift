@@ -2,12 +2,13 @@
 //  City.swift
 //  Sweatherift
 //
-//  Created by Prateek Mahendrakar on 12/23/26.
-//
 
 import Foundation
 
 struct City: Codable, Hashable, Identifiable, Sendable {
+   /// Shared by every reading of the user's position, so its page keeps its place while they move.
+   static let currentLocationID = UUID(uuidString: "00000000-0000-0000-0000-000000000001")!
+
    let id: UUID
    let name: String
    let region: String?
@@ -18,5 +19,9 @@ struct City: Codable, Hashable, Identifiable, Sendable {
 
    var timeZone: TimeZone {
       TimeZone(identifier: timeZoneIdentifier) ?? .current
+   }
+
+   func isSamePlace(as other: City) -> Bool {
+      name == other.name && region == other.region && country == other.country
    }
 }

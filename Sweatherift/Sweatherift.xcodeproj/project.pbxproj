@@ -89,6 +89,31 @@
 		6EAA3840110A1F4BC7C6EE9E /* SweatScoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E5DCD70522FEA74871972C5 /* SweatScoreTests.swift */; };
 		6EEAB127205C42A454AA270C /* SweatpocalypseFinderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E1C350239E1182CB976252A /* SweatpocalypseFinderTests.swift */; };
 		6ECB8EAAB86A75F41D0DCA5B /* WeatherSnapshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E8BB14299EB3204657986E2 /* WeatherSnapshotTests.swift */; };
+		6E7D92AD1CC37B973D7E2649 /* SavedCities.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E97E186154D33353581E8FA /* SavedCities.swift */; };
+		6E9CFC2B16EB6A1A831FD287 /* CitySuggestion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EB71E0C163BA514A66BCC68 /* CitySuggestion.swift */; };
+		6EC1E5D12E3A4962C97486BF /* LocationAccess.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E882D8D321079F602B16B16 /* LocationAccess.swift */; };
+		6E5F71D3E4C9D4BDF699F243 /* WeatherProviding.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E92F141EF7D621C6DD4D22B /* WeatherProviding.swift */; };
+		6E4C11F2838C783F3990DCD5 /* CitySearching.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EC1B33C23B75D8680296E25 /* CitySearching.swift */; };
+		6E57EC1DB830C28ADBC7700B /* CitySearchError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E2CB487BD99C7F68330C40E /* CitySearchError.swift */; };
+		6E89ABFD4EDB55111AEB0C30 /* LocationProviding.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E38F0446A2771D28150A611 /* LocationProviding.swift */; };
+		6EDFA9BAC7033AAB07E08D76 /* LocationError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E94E8E8B83482E317B00A4D /* LocationError.swift */; };
+		6E81047E1E7E6B873B970076 /* CityStoring.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EB8CE68EC6B8F1DBA3B5E67 /* CityStoring.swift */; };
+		6E673E2E8BB3879ACFEEB4D8 /* CityStoreError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EF6274BD631362BED3BA076 /* CityStoreError.swift */; };
+		6EDEB8056DADEBD86A028CDD /* CachingWeatherProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EE80D0F0719CCC90D15B24C /* CachingWeatherProvider.swift */; };
+		6E9F36FD95E052035CB02FB0 /* WeatherKitProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EF8C0F8D90F04C74F781607 /* WeatherKitProvider.swift */; };
+		6E9E58956F06733BE9CDB6FB /* CurrentConditions+WeatherKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EDFE3A0A563CD0B0BD53D65 /* CurrentConditions+WeatherKit.swift */; };
+		6EEF9BB826055CE1033D872B /* HourForecast+WeatherKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ED1CE6862EC3B1CC8951793 /* HourForecast+WeatherKit.swift */; };
+		6E965F34C6706A5859CB81F3 /* DayForecast+WeatherKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EBE00D63BCACB45CECB84A9 /* DayForecast+WeatherKit.swift */; };
+		6E892DB3EC882CF90DD07839 /* RainMinute+WeatherKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E4CD7497BA7B27B81AA8C46 /* RainMinute+WeatherKit.swift */; };
+		6E129DB5939CC5319F86388C /* WeatherAlertInfo+WeatherKit.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E8E444F77F1484C922F580A /* WeatherAlertInfo+WeatherKit.swift */; };
+		6E876425B2A989F884CFBC02 /* MapKitCitySearch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E289BEC941E0CA9F8DBBB63 /* MapKitCitySearch.swift */; };
+		6E33EBF9C41E24F78730F25F /* CoreLocationProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ECE54CEF43DD7FB568EE391 /* CoreLocationProvider.swift */; };
+		6E7F4AA0D29E170A524F72C9 /* AppGroupCityStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6ED62FAAFB06C2C92BF66CDB /* AppGroupCityStore.swift */; };
+		6E45A4483F3DC52C26BBA277 /* CityFixture.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E529D142E2FE3F4A5167196 /* CityFixture.swift */; };
+		6E2179DD268C5E85A3AB0605 /* SavedCitiesTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EC2D8A47F975315B2DC0542 /* SavedCitiesTests.swift */; };
+		6E979A539C85AAF8ADAEC5C3 /* WeatherProviderMock.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EF4A73C612C2C30E9502C9C /* WeatherProviderMock.swift */; };
+		6E3BD697529B70513DBBC791 /* CachingWeatherProviderTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E2C8AD624A67C771F93FB34 /* CachingWeatherProviderTests.swift */; };
+		6E7452B550833BD415239E37 /* AppGroupCityStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E1BF744704D3327C7E1FC39 /* AppGroupCityStoreTests.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -193,6 +218,32 @@
 		6E5DCD70522FEA74871972C5 /* SweatScoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SweatScoreTests.swift; sourceTree = "<group>"; };
 		6E1C350239E1182CB976252A /* SweatpocalypseFinderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SweatpocalypseFinderTests.swift; sourceTree = "<group>"; };
 		6E8BB14299EB3204657986E2 /* WeatherSnapshotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherSnapshotTests.swift; sourceTree = "<group>"; };
+		6E2A0C5E7B1D4F3A9C8E1B20 /* Sweatherift.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = Sweatherift.entitlements; sourceTree = "<group>"; };
+		6E97E186154D33353581E8FA /* SavedCities.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedCities.swift; sourceTree = "<group>"; };
+		6EB71E0C163BA514A66BCC68 /* CitySuggestion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CitySuggestion.swift; sourceTree = "<group>"; };
+		6E882D8D321079F602B16B16 /* LocationAccess.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationAccess.swift; sourceTree = "<group>"; };
+		6E92F141EF7D621C6DD4D22B /* WeatherProviding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherProviding.swift; sourceTree = "<group>"; };
+		6EC1B33C23B75D8680296E25 /* CitySearching.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CitySearching.swift; sourceTree = "<group>"; };
+		6E2CB487BD99C7F68330C40E /* CitySearchError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CitySearchError.swift; sourceTree = "<group>"; };
+		6E38F0446A2771D28150A611 /* LocationProviding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationProviding.swift; sourceTree = "<group>"; };
+		6E94E8E8B83482E317B00A4D /* LocationError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationError.swift; sourceTree = "<group>"; };
+		6EB8CE68EC6B8F1DBA3B5E67 /* CityStoring.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CityStoring.swift; sourceTree = "<group>"; };
+		6EF6274BD631362BED3BA076 /* CityStoreError.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CityStoreError.swift; sourceTree = "<group>"; };
+		6EE80D0F0719CCC90D15B24C /* CachingWeatherProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CachingWeatherProvider.swift; sourceTree = "<group>"; };
+		6EF8C0F8D90F04C74F781607 /* WeatherKitProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherKitProvider.swift; sourceTree = "<group>"; };
+		6EDFE3A0A563CD0B0BD53D65 /* CurrentConditions+WeatherKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CurrentConditions+WeatherKit.swift"; sourceTree = "<group>"; };
+		6ED1CE6862EC3B1CC8951793 /* HourForecast+WeatherKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "HourForecast+WeatherKit.swift"; sourceTree = "<group>"; };
+		6EBE00D63BCACB45CECB84A9 /* DayForecast+WeatherKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "DayForecast+WeatherKit.swift"; sourceTree = "<group>"; };
+		6E4CD7497BA7B27B81AA8C46 /* RainMinute+WeatherKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "RainMinute+WeatherKit.swift"; sourceTree = "<group>"; };
+		6E8E444F77F1484C922F580A /* WeatherAlertInfo+WeatherKit.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WeatherAlertInfo+WeatherKit.swift"; sourceTree = "<group>"; };
+		6E289BEC941E0CA9F8DBBB63 /* MapKitCitySearch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MapKitCitySearch.swift; sourceTree = "<group>"; };
+		6ECE54CEF43DD7FB568EE391 /* CoreLocationProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CoreLocationProvider.swift; sourceTree = "<group>"; };
+		6ED62FAAFB06C2C92BF66CDB /* AppGroupCityStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppGroupCityStore.swift; sourceTree = "<group>"; };
+		6E529D142E2FE3F4A5167196 /* CityFixture.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CityFixture.swift; sourceTree = "<group>"; };
+		6EC2D8A47F975315B2DC0542 /* SavedCitiesTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SavedCitiesTests.swift; sourceTree = "<group>"; };
+		6EF4A73C612C2C30E9502C9C /* WeatherProviderMock.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WeatherProviderMock.swift; sourceTree = "<group>"; };
+		6E2C8AD624A67C771F93FB34 /* CachingWeatherProviderTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CachingWeatherProviderTests.swift; sourceTree = "<group>"; };
+		6E1BF744704D3327C7E1FC39 /* AppGroupCityStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppGroupCityStoreTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -235,6 +286,7 @@
 			children = (
 				6E9C69CE29FED0CF006CEDAD /* RESTServiceMock.swift */,
 				6E96E64529FEE00F002B3492 /* AnaltyicsServiceMock.swift */,
+				6EF4A73C612C2C30E9502C9C /* WeatherProviderMock.swift */,
 			);
 			path = Mocks;
 			sourceTree = "<group>";
@@ -377,6 +429,7 @@
 			children = (
 				6EC9E6E638ECEB99C135F565 /* Domain */,
 				6EBCB73C29FF8039000F8F19 /* Info.plist */,
+				6E2A0C5E7B1D4F3A9C8E1B20 /* Sweatherift.entitlements */,
 				6E96E66229FF69AD002B3492 /* Resources */,
 				6EA75C3E29FB585600602ED0 /* Core */,
 				6E9C69D229FED748006CEDAD /* Helpers */,
@@ -385,6 +438,8 @@
 				6EA75C3729FB52EC00602ED0 /* Views */,
 				6EBB4BC929FB0717005C35CF /* SweatheriftApp.swift */,
 				6EBB4BCF29FB0718005C35CF /* Preview Content */,
+				6E786CA19F7A722901AEC919 /* Application */,
+				6E574DF4D8A8F83284980D7C /* Infrastructure */,
 			);
 			path = Sweatherift;
 			sourceTree = "<group>";
@@ -405,6 +460,7 @@
 				6E9C69CD29FED0B2006CEDAD /* Mocks */,
 				6E9C69D529FED79F006CEDAD /* HomeViewModelTests.swift */,
 				6E96E66529FF790A002B3492 /* WeatherViewModelTests.swift */,
+				6E3A1451C8495BA5A871C235 /* Infrastructure */,
 			);
 			path = SweatheriftTests;
 			sourceTree = "<group>";
@@ -437,6 +493,9 @@
 				6EE1AFE9EB5C320902BFF63B /* WeatherAlertInfo.swift */,
 				6E0470DA63B20C2C13F915B4 /* WeatherSnapshot.swift */,
 				6E20258F2FBCD09536F45861 /* WindReading.swift */,
+				6E97E186154D33353581E8FA /* SavedCities.swift */,
+				6EB71E0C163BA514A66BCC68 /* CitySuggestion.swift */,
+				6E882D8D321079F602B16B16 /* LocationAccess.swift */,
 			);
 			path = Domain;
 			sourceTree = "<group>";
@@ -450,8 +509,50 @@
 				6E5DCD70522FEA74871972C5 /* SweatScoreTests.swift */,
 				6E1C350239E1182CB976252A /* SweatpocalypseFinderTests.swift */,
 				6E8BB14299EB3204657986E2 /* WeatherSnapshotTests.swift */,
+				6E529D142E2FE3F4A5167196 /* CityFixture.swift */,
+				6EC2D8A47F975315B2DC0542 /* SavedCitiesTests.swift */,
 			);
 			path = Domain;
+			sourceTree = "<group>";
+		};
+		6E786CA19F7A722901AEC919 /* Application */ = {
+			isa = PBXGroup;
+			children = (
+				6E92F141EF7D621C6DD4D22B /* WeatherProviding.swift */,
+				6EC1B33C23B75D8680296E25 /* CitySearching.swift */,
+				6E2CB487BD99C7F68330C40E /* CitySearchError.swift */,
+				6E38F0446A2771D28150A611 /* LocationProviding.swift */,
+				6E94E8E8B83482E317B00A4D /* LocationError.swift */,
+				6EB8CE68EC6B8F1DBA3B5E67 /* CityStoring.swift */,
+				6EF6274BD631362BED3BA076 /* CityStoreError.swift */,
+			);
+			path = Application;
+			sourceTree = "<group>";
+		};
+		6E574DF4D8A8F83284980D7C /* Infrastructure */ = {
+			isa = PBXGroup;
+			children = (
+				6EE80D0F0719CCC90D15B24C /* CachingWeatherProvider.swift */,
+				6EF8C0F8D90F04C74F781607 /* WeatherKitProvider.swift */,
+				6EDFE3A0A563CD0B0BD53D65 /* CurrentConditions+WeatherKit.swift */,
+				6ED1CE6862EC3B1CC8951793 /* HourForecast+WeatherKit.swift */,
+				6EBE00D63BCACB45CECB84A9 /* DayForecast+WeatherKit.swift */,
+				6E4CD7497BA7B27B81AA8C46 /* RainMinute+WeatherKit.swift */,
+				6E8E444F77F1484C922F580A /* WeatherAlertInfo+WeatherKit.swift */,
+				6E289BEC941E0CA9F8DBBB63 /* MapKitCitySearch.swift */,
+				6ECE54CEF43DD7FB568EE391 /* CoreLocationProvider.swift */,
+				6ED62FAAFB06C2C92BF66CDB /* AppGroupCityStore.swift */,
+			);
+			path = Infrastructure;
+			sourceTree = "<group>";
+		};
+		6E3A1451C8495BA5A871C235 /* Infrastructure */ = {
+			isa = PBXGroup;
+			children = (
+				6E2C8AD624A67C771F93FB34 /* CachingWeatherProviderTests.swift */,
+				6E1BF744704D3327C7E1FC39 /* AppGroupCityStoreTests.swift */,
+			);
+			path = Infrastructure;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -650,6 +751,26 @@
 				6EE869572A0162CF0005A106 /* CachedAsyncImageView.swift in Sources */,
 				6EDBB2AB29FE2B2D0044F34D /* InjectedPropertyWrapper.swift in Sources */,
 				6EE869592A0163370005A106 /* CachedAsyncImageLoader.swift in Sources */,
+				6E7D92AD1CC37B973D7E2649 /* SavedCities.swift in Sources */,
+				6E9CFC2B16EB6A1A831FD287 /* CitySuggestion.swift in Sources */,
+				6EC1E5D12E3A4962C97486BF /* LocationAccess.swift in Sources */,
+				6E5F71D3E4C9D4BDF699F243 /* WeatherProviding.swift in Sources */,
+				6E4C11F2838C783F3990DCD5 /* CitySearching.swift in Sources */,
+				6E57EC1DB830C28ADBC7700B /* CitySearchError.swift in Sources */,
+				6E89ABFD4EDB55111AEB0C30 /* LocationProviding.swift in Sources */,
+				6EDFA9BAC7033AAB07E08D76 /* LocationError.swift in Sources */,
+				6E81047E1E7E6B873B970076 /* CityStoring.swift in Sources */,
+				6E673E2E8BB3879ACFEEB4D8 /* CityStoreError.swift in Sources */,
+				6EDEB8056DADEBD86A028CDD /* CachingWeatherProvider.swift in Sources */,
+				6E9F36FD95E052035CB02FB0 /* WeatherKitProvider.swift in Sources */,
+				6E9E58956F06733BE9CDB6FB /* CurrentConditions+WeatherKit.swift in Sources */,
+				6EEF9BB826055CE1033D872B /* HourForecast+WeatherKit.swift in Sources */,
+				6E965F34C6706A5859CB81F3 /* DayForecast+WeatherKit.swift in Sources */,
+				6E892DB3EC882CF90DD07839 /* RainMinute+WeatherKit.swift in Sources */,
+				6E129DB5939CC5319F86388C /* WeatherAlertInfo+WeatherKit.swift in Sources */,
+				6E876425B2A989F884CFBC02 /* MapKitCitySearch.swift in Sources */,
+				6E33EBF9C41E24F78730F25F /* CoreLocationProvider.swift in Sources */,
+				6E7F4AA0D29E170A524F72C9 /* AppGroupCityStore.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -669,6 +790,11 @@
 				6E96E64D29FEE6AF002B3492 /* Bundle+Extension.swift in Sources */,
 				6E9C69D629FED79F006CEDAD /* HomeViewModelTests.swift in Sources */,
 				6E96E66629FF790A002B3492 /* WeatherViewModelTests.swift in Sources */,
+				6E45A4483F3DC52C26BBA277 /* CityFixture.swift in Sources */,
+				6E2179DD268C5E85A3AB0605 /* SavedCitiesTests.swift in Sources */,
+				6E979A539C85AAF8ADAEC5C3 /* WeatherProviderMock.swift in Sources */,
+				6E3BD697529B70513DBBC791 /* CachingWeatherProviderTests.swift in Sources */,
+				6E7452B550833BD415239E37 /* AppGroupCityStoreTests.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -819,6 +945,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = Accent;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_ENTITLEMENTS = Sweatherift/Sweatherift.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -829,19 +956,18 @@
 				INFOPLIST_FILE = Sweatherift/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "S-Weather-ift";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.weather";
-				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Need location access for getting weather data.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Your location is used to show the weather where you are.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen.storyboard;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.2;
+				MARKETING_VERSION = 2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.PrateekMahendrakar.Sweatherift;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -857,6 +983,7 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = Accent;
 				ASSETCATALOG_COMPILER_INCLUDE_ALL_APPICON_ASSETS = NO;
+				CODE_SIGN_ENTITLEMENTS = Sweatherift/Sweatherift.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
 				CODE_SIGN_STYLE = Manual;
@@ -869,19 +996,18 @@
 				INFOPLIST_FILE = Sweatherift/Info.plist;
 				INFOPLIST_KEY_CFBundleDisplayName = "S-Weather-ift";
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.weather";
-				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Need location access for getting weather data.";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Your location is used to show the weather where you are.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
-				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen.storyboard;
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
-				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				MARKETING_VERSION = 1.2;
+				MARKETING_VERSION = 2.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.PrateekMahendrakar.Sweatherift;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				PROVISIONING_PROFILE_SPECIFIER = "";
@@ -900,7 +1026,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.prateek.SweatheriftTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -919,7 +1045,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.prateek.SweatheriftTests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -937,7 +1063,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.prateek.SweatheriftUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -955,7 +1081,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 17.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.prateek.SweatheriftUITests;
 				PRODUCT_NAME = "$(TARGET_NAME)";

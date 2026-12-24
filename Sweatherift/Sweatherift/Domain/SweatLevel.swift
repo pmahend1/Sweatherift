@@ -2,8 +2,6 @@
 //  SweatLevel.swift
 //  Sweatherift
 //
-//  Created by Prateek Mahendrakar on 12/23/26.
-//
 
 import Foundation
 

@@ -2,8 +2,6 @@
 //  SweatpocalypseFinderTests.swift
 //  SweatheriftTests
 //
-//  Created by Prateek Mahendrakar on 12/23/26.
-//
 
 import Foundation
 @testable import Sweatherift
